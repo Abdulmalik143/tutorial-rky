@@ -2,7 +2,7 @@
 
 <div dir="rtl">
 
-## 🇸🇦 نظرة عامة
+##  نظرة عامة
 
 مشروع ويب تعليمي مبني بـ:
 
@@ -31,6 +31,7 @@ install-lib/
 └── src/
     ├── main.jsx          # نقطة انطلاق React
     ├── App.jsx           # تعريف المسارات (Routes)
+    ├── api/              # كل عمليات الشبكة (API) في مكان واحد
     ├── assets/           # الصور والأيقونات
     ├── components/       # عناصر UI قابلة لإعادة الاستخدام
     ├── context/          # الحالة العامة (Context API)
@@ -48,6 +49,7 @@ install-lib/
 
 | المجلد | المسؤولية | ليه منفصل؟ |
 |--------|-----------|-------------|
+| `api/` | كل عمليات الشبكة (client + دوال الطلبات) | نجمع طلبات الـ API في مكان واحد، سهل تعديلها أو تبديل الخادم دون لمس الواجهة |
 | `pages/` | كل صفحة route مستقلة | تلاقي أي صفحة بسرعة، وتضيف صفحة جديدة بسهولة |
 | `layouts/` | الهيكل المشترك (نافبار/فوتر) | نكتبه مرة واحدة بدل تكراره في كل صفحة |
 | `components/` | عناصر UI صغيرة قابلة لإعادة الاستخدام | نستعملها عبر أكثر من صفحة بدون تكرار الكود |
@@ -93,6 +95,7 @@ npm run lint     # lint with oxlint
 src/
 ├── main.jsx      # React entry point
 ├── App.jsx       # route definitions
+├── api/          # all network (API) operations in one place
 ├── assets/       # images & icons
 ├── components/   # reusable UI pieces
 ├── context/      # global state (Context API)
@@ -108,6 +111,7 @@ src/
 
 The guiding principles are **separation of concerns** and **scalability**: every kind of code has one obvious home, so it stays easy to find, change, and extend as the project grows.
 
+- **`api/`** — all network calls (the axios client + request functions) in one layer, so the API is easy to change or swap servers without touching the UI.
 - **`pages/`** — each route is a self-contained page; easy to locate and add new ones.
 - **`layouts/`** — the shared shell (nav/footer) lives in one place instead of being repeated on every page.
 - **`components/`** — small, reusable UI elements shared across pages.

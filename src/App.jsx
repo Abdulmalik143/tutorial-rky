@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import './styles/App.css'
-import MainLayout from './layouts/mainlayout'
+import MainLayout from './layouts/MainLayout'
 import Home from './pages/Home'
 import About from './pages/About'
 import Contact from './pages/Contact'

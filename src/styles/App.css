@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+	--color-primary: oklch(50% 0.2 260);
+}
+
+:root {
+  /* Light theme (default) */
+  --background: oklch(1 0 0);
+  --surface: oklch(0.98 0 0);
+  --text: oklch(0.2 0 0);
+  --text-strong: oklch(0.1 0 0);
+
+  /* Brand colors – light and dark versions */
+  --brand-50: oklch(0.995 0.0025 264.353); /* Very light blue/violet tint */
+  --brand-100: oklch(0.966 0.02601 264.353);
+  --brand-200: oklch(0.919 0.05125 264.353);
+  --brand-300: oklch(0.825 0.08144 264.353);
+  --brand-400: oklch(0.656 0.10769 264.353);
+  --brand-500: oklch(0.5 0.13 264.353); /* Main brand color */
+  --brand-600: oklch(0.428 0.1338 264.353);
+  --brand-700: oklch(0.363 0.12678 264.353);
+  --brand-800: oklch(0.287 0.10513 264.353);
+  --brand-900: oklch(0.2 0.07614 264.353);
+  --brand-950: oklch(0.15 0.05746 264.353);
+
+  /* Feedback and status colors */
+  --success-50: oklch(0.98 0.005 146); /* Light green tint */
+  --success-100: oklch(0.94 0.010 146);
+  --success-200: oklch(0.87 0.020 146);
+  --success-300: oklch(0.76 0.035 146);
+  --success-400: oklch(0.6 0.050 146);
+  --success-500: oklch(0.45 0.070 146); /* Main green color */
+  --success-600: oklch(0.38 0.072 146);
+  --success-700: oklch(0.32 0.067 146);
+  --success-800: oklch(0.25 0.055 146);
+  --success-900: oklch(0.19 0.042 146);
+  --success-950: oklch(0.14 0.032 146);
+
+  --warning-50: oklch(0.98 0.005 80); /* Light yellow tint */
+  --warning-100: oklch(0.95 0.010 80);
+  --warning-200: oklch(0.89 0.022 80);
+  --warning-300: oklch(0.78 0.038 80);
+  --warning-400: oklch(0.63 0.055 80);
+  --warning-500: oklch(0.48 0.075 80); /* Main yellow color */
+  --warning-600: oklch(0.41 0.078 80);
+  --warning-700: oklch(0.35 0.073 80);
+  --warning-800: oklch(0.28 0.060 80);
+  --warning-900: oklch(0.21 0.045 80);
+  --warning-950: oklch(0.15 0.035 80);
+
+  --error-50: oklch(0.98 0.005 25); /* Light red tint */
+  --error-100: oklch(0.94 0.012 25);
+  --error-200: oklch(0.88 0.024 25);
+  --error-300: oklch(0.77 0.042 25);
+  --error-400: oklch(0.62 0.060 25);
+  --error-500: oklch(0.47 0.078 25); /* Main red color */
+  --error-600: oklch(0.4 0.082 25);
+  --error-700: oklch(0.34 0.078 25);
+  --error-800: oklch(0.27 0.065 25);
+  --error-900: oklch(0.2 0.050 25);
+  --error-950: oklch(0.15 0.038 25);
+
+  --info-50: oklch(0.98 0.005 240); /* Light blue tint */
+  --info-100: oklch(0.95 0.010 240);
+  --info-200: oklch(0.89 0.020 240);
+  --info-300: oklch(0.78 0.035 240);
+  --info-400: oklch(0.63 0.050 240);
+  --info-500: oklch(0.48 0.070 240); /* Main blue color */
+  --info-600: oklch(0.41 0.072 240);
+  --info-700: oklch(0.35 0.067 240);
+  --info-800: oklch(0.28 0.055 240);
+  --info-900: oklch(0.21 0.042 240);
+  --info-950: oklch(0.15 0.032 240);
+
+  /* Neutral grays – light mode */
+  --neutral-50: oklch(0.995 0.001 0);
+  --neutral-100: oklch(0.98 0.005 0);
+  --neutral-200: oklch(0.95 0.010 0);
+  --neutral-300: oklch(0.90 0.015 0);
+  --neutral-400: oklch(0.80 0.020 0);
+  --neutral-500: oklch(0.70 0.025 0);
+  --neutral-600: oklch(0.60 0.020 0);
+  --neutral-700: oklch(0.50 0.015 0);
+  --neutral-800: oklch(0.40 0.010 0);
+  --neutral-900: oklch(0.30 0.005 0);
+  --neutral-950: oklch(0.20 0.002 0);
+}

@@ -1,4 +1,3 @@
-// pages/Contact.jsx
 
 export default function Contact() {
   return (
